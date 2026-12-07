@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://db8q0lvrhnwke"]
+
+[ext_resource type="Texture2D" uid="uid://criluegr4qysm" path="res://uuuuuuuuu.jpg" id="1_hgitt"]
+[ext_resource type="Texture2D" uid="uid://8scpnfitlt3w" path="res://ludo.jpg" id="2_hj5gr"]
+
+[node name="Node2D" type="Node2D" unique_id=1284264211]
+
+[node name="Uuuuuuuuu" type="Sprite2D" parent="." unique_id=614742771]
+position = Vector2(638, 649)
+scale = Vector2(2.7419045, 1)
+texture = ExtResource("1_hgitt")
+
+[node name="Ludo" type="Sprite2D" parent="." unique_id=1043949231]
+position = Vector2(603, 226)
+scale = Vector2(0.41125, 0.17411764)
+texture = ExtResource("2_hj5gr")

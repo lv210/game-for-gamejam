@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://2rqmvqvj4bo3"]
+
+[ext_resource type="Script" uid="uid://bp4hjg2clvh8l" path="res://mirino.gd" id="1_bshwb"]
+[ext_resource type="Texture2D" uid="uid://cp6enumq48blj" path="res://mirino.png" id="2_wcc5q"]
+
+[node name="Node2D" type="Node2D" unique_id=45083796]
+script = ExtResource("1_bshwb")
+
+[node name="mirino" type="Sprite2D" parent="." unique_id=147518551]
+texture = ExtResource("2_wcc5q")
