@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://v7llexidi0di"]
+
+[ext_resource type="PackedScene" uid="uid://b11scr4ba27pl" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://criluegr4qysm" path="res://uuuuuuuuu.jpg" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://2rqmvqvj4bo3" path="res://mirino.tscn" id="3_h2yge"]
+
+[node name="Node2D" type="Node2D" unique_id=373227358]
+
+[node name="mirino" parent="." unique_id=45083796 instance=ExtResource("3_h2yge")]
+top_level = true
+position = Vector2(577, 327)
+
+[node name="Node2D" parent="." unique_id=1710580199 instance=ExtResource("1_ig7tw")]
+top_level = true
+position = Vector2(576, 324)
+
+[node name="Uuuuuuuuu" type="Sprite2D" parent="." unique_id=98731755]
+position = Vector2(559.00006, 317)
+scale = Vector2(2.1038096, 1.8828571)
+texture = ExtResource("2_0xm2m")
