@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dknhfbluxlwo8"]
+
+[ext_resource type="Script" uid="uid://ks0ed30eovgy" path="res://spawnpoint.gd" id="1_y74wa"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_ihbif"]
+
+[node name="spawnpoint" type="Node2D" unique_id=89950466]
+script = ExtResource("1_y74wa")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1409289333]
+mesh = SubResource("QuadMesh_ihbif")

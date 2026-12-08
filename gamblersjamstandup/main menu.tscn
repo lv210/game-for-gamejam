@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://ba43cnnvxoafd"]
 
+[ext_resource type="Script" uid="uid://c6qcrjgrvtb32" path="res://button.gd" id="1_7mewq"]
+
 [node name="Control" type="Control" unique_id=588843488]
 layout_mode = 3
 anchors_preset = 15
@@ -7,3 +9,12 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="Button" type="Button" parent="." unique_id=335492533]
+layout_mode = 0
+offset_left = 379.0
+offset_top = 202.0
+offset_right = 599.0
+offset_bottom = 259.0
+text = "start"
+script = ExtResource("1_7mewq")

@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://djireg04uw5yf"]
+
+[ext_resource type="Script" uid="uid://cn3uxvxc0fs82" path="res://enemy.gd" id="1_4gyqm"]
+[ext_resource type="Texture2D" uid="uid://bmal88iqd7y6h" path="res://png gun.png" id="2_qi2p4"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_ihbif"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tihks"]
+radius = 15.0
+height = 60.0
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=508880674]
+script = ExtResource("1_4gyqm")
+
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=101734090]
+target_position = Vector2(61, 0)
+
+[node name="PngGun" type="Sprite2D" parent="RayCast2D" unique_id=130444474]
+position = Vector2(61, 0)
+scale = Vector2(0.014900001, 0.014900001)
+texture = ExtResource("2_qi2p4")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=2050067786]
+scale = Vector2(29.999998, 29.999998)
+mesh = SubResource("CapsuleMesh_ihbif")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1430107643]
+shape = SubResource("CapsuleShape2D_tihks")
