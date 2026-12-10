@@ -4,8 +4,8 @@
 
 extends Node2D
 @onready var mouseMotion = InputEventMouse
-
-var mirino = load("res://mirino.png")
+@onready var player = $"../player"
+@onready var crosshairBig = $mirino
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -14,3 +14,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	position =  get_global_mouse_position()
+	scale_self()
+func scale_self():
+	var playerPos = player.get_position()
+	crosshairBig.scale = Vector2((global_position.distance_to(playerPos) * 0.0005) + 0.25, (global_position.distance_to(playerPos) * 0.0005) + 0.25)

@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://cyb6d6syktsss"]
+
+[ext_resource type="Script" uid="uid://8gddgg87kqqr" path="res://enemydrop.gd" id="1_urq50"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_tihks"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ihbif"]
+radius = 4.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_vvxn6"]
+
+[sub_resource type="PrismMesh" id="PrismMesh_fxh6n"]
+left_to_right = 2.0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ihbif"]
+
+[node name="EnemyDrop" type="Node2D" unique_id=1525997033]
+scale = Vector2(30, 30)
+script = ExtResource("1_urq50")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1678026067]
+mesh = SubResource("SphereMesh_tihks")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MeshInstance2D" unique_id=595712110]
+shape = SubResource("CircleShape2D_ihbif")
+
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="." unique_id=1003734235]
+mesh = SubResource("QuadMesh_vvxn6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MeshInstance2D2" unique_id=1379594457]
+shape = SubResource("CircleShape2D_ihbif")
+
+[node name="MeshInstance2D3" type="MeshInstance2D" parent="." unique_id=1097102306]
+mesh = SubResource("PrismMesh_fxh6n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MeshInstance2D3" unique_id=85612046]
+shape = SubResource("CircleShape2D_ihbif")
+
+[node name="MeshInstance2D4" type="MeshInstance2D" parent="." unique_id=778475294]
+mesh = SubResource("CylinderMesh_ihbif")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MeshInstance2D4" unique_id=1493372653]
+shape = SubResource("CircleShape2D_ihbif")

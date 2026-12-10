@@ -1,20 +1,31 @@
 [gd_scene format=3 uid="uid://ba43cnnvxoafd"]
 
 [ext_resource type="Script" uid="uid://c6qcrjgrvtb32" path="res://button.gd" id="1_7mewq"]
+[ext_resource type="Texture2D" uid="uid://cfo4ddr7nnaks" path="res://buttonNormal.png" id="2_qqwyt"]
+[ext_resource type="Texture2D" uid="uid://ce8js2sfxnvns" path="res://buttonPress.png" id="3_iv0vr"]
+[ext_resource type="Texture2D" uid="uid://cgrd173myqsc8" path="res://buttonHover.png" id="4_5d0og"]
 
 [node name="Control" type="Control" unique_id=588843488]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = 32.0
+offset_right = 12.0
+offset_bottom = 32.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Button" type="Button" parent="." unique_id=335492533]
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1611433150]
+texture_filter = 1
 layout_mode = 0
-offset_left = 379.0
-offset_top = 202.0
-offset_right = 599.0
-offset_bottom = 259.0
-text = "start"
+offset_left = 326.0
+offset_top = 261.0
+offset_right = 811.3936
+offset_bottom = 395.0
+texture_normal = ExtResource("2_qqwyt")
+texture_pressed = ExtResource("3_iv0vr")
+texture_hover = ExtResource("4_5d0og")
+stretch_mode = 5
 script = ExtResource("1_7mewq")
